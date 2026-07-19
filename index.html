@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the deep, glorious history of Tamil Nadu. An interactive digital museum showcasing ancient dynasties, classical literature, Dravidian architecture, and heritage sites.">
+  <title>Tamil Nadu: The Land of Immortal History</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Dust Particles Grid Overlay -->
+  <div class="dust-particles"></div>
+
+  <!-- Header & Navigation -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-symbol">தமிழ்</div>
+        <span class="gold-gradient-text">Tamil Nadu History</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#dynasties">Dynasties</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li><a href="#heritage">Heritage Map</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Landing Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Ancient & Classical</div>
+      <h1 class="hero-title"><span class="gold-gradient-text">Cradle of Dravidian</span> Civilization</h1>
+      <p class="hero-description">
+        Journey through 2,500+ years of uninterrupted culture, maritime empires, and monumental stone art. Tamil Nadu is home to one of the world's longest-surviving classical languages and a heritage that spans from Keezhadi to the modern day.
+      </p>
+      <a href="#timeline" class="hero-cta">
+        <span>Explore the Archives</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <main>
+    <!-- Interactive Timeline Section -->
+    <section class="timeline-section section-padding" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <h2>Historical Epochs</h2>
+          <div class="decorative-divider"><span></span></div>
+          <p class="sub-header">Follow the chronological rise of civilizations, cultural booms, and struggles that defined the southern peninsula.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Keezhadi & Sangam Era -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">600 BCE – 300 CE</div>
+            <div class="timeline-card glass-panel">
+              <h3>The Keezhadi & Sangam Dawn</h3>
+              <p>Recent carbon dating of excavations along the Vaigai river (Keezhadi) has pushed the roots of Tamil civilization to the 6th century BCE. This was the era of the "Muvendar" (Chera, Chola, and Pandya dynasties) and the legendary Sangam academies that produced unparalleled literature.</p>
+              <span class="highlight">Key Archeology: Keezhadi, Kodumanal</span>
+            </div>
+          </div>
+
+          <!-- Kalabhra Interregnum -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">300 CE – 590 CE</div>
+            <div class="timeline-card glass-panel">
+              <h3>The Kalabhra Interregnum</h3>
+              <p>Following the decline of the early Sangam rulers, the Kalabhras invaded and ruled the Tamil country. Often termed the "dark age" due to limited records, it was actually a time of significant literary creation, including the epic Tamil moral codes.</p>
+              <span class="highlight">Key Texts: Silappatikaram, Manimekalai</span>
+            </div>
+          </div>
+
+          <!-- Pallava & Pandya Resurgence -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">600 CE – 900 CE</div>
+            <div class="timeline-card glass-panel">
+              <h3>Pallava & Pandya Resurgence</h3>
+              <p>The Pallavas rose to prominence from Kanchipuram, clashing with the revived Pandyas of Madurai. Under rulers like Narasimhavarman I, the Pallavas pioneered monumental rock-cut and monolithic shore temple architecture along the Coromandel coast.</p>
+              <span class="highlight">Key Monument: Mahabalipuram Shrines</span>
+            </div>
+          </div>
+
+          <!-- Imperial Cholas -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">900 CE – 1279 CE</div>
+            <div class="timeline-card glass-panel">
+              <h3>The Imperial Chola Golden Age</h3>
+              <p>Rising under Vijayalaya, the Chola Empire became a supreme maritime power. Rulers like Rajaraja I and Rajendra I built monumental temples, established highly efficient local administrations, and launched naval expeditions to Southeast Asia.</p>
+              <span class="highlight">Key Monument: Brihadeeswarar Temple</span>
+            </div>
+          </div>
+
+          <!-- Vijayanagara & Nayak Period -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">14th – 18th Century</div>
+            <div class="timeline-card glass-panel">
+              <h3>Vijayanagara & Nayak Renaissance</h3>
+              <p>With the fragmentation of southern kingdoms, the Vijayanagara empire integrated the region. Later, autonomous Nayak governors (in Madurai, Tanjore, and Senji) fostered high cultural production, massive temple expansions, and Carnatic music.</p>
+              <span class="highlight">Key Monument: Madurai Meenakshi Temple</span>
+            </div>
+          </div>
+
+          <!-- Colonial Rule & Freedom Struggles -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">18th Century – 1947</div>
+            <div class="timeline-card glass-panel">
+              <h3>Colonial Era & Resistance</h3>
+              <p>The British East India Company secured dominance, creating the Madras Presidency. Tamil leaders (like Veerapandiya Kattabomman, V.O. Chidambaram Pillai, and Subramania Bharati) led heroic resistances and intellectual movements for independence.</p>
+              <span class="highlight">Key Event: Vellore Mutiny (1806)</span>
+            </div>
+          </div>
+
+          <!-- Post-Independence -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">1947 – Present</div>
+            <div class="timeline-card glass-panel">
+              <h3>Modern Tamil Nadu</h3>
+              <p>Post-independence, Madras State was reorganized linguistically and later renamed "Tamil Nadu" in 1969. The state saw a powerful Dravidian social reformation movement, leading to outstanding achievements in human development, education, and industrial growth.</p>
+              <span class="highlight">Key Focus: Social Justice & Tech Boom</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynasty Grid Section -->
+    <section class="dynasty-section section-padding" id="dynasties">
+      <div class="container">
+        <div class="section-header">
+          <h2>Imperial Dynasties</h2>
+          <div class="decorative-divider"><span></span></div>
+          <p class="sub-header">Meet the legendary royal houses whose military power, trade networks, and patronage formed the core of Tamil identity.</p>
+        </div>
+
+        <div class="dynasty-grid">
+          <!-- Chola Card -->
+          <div class="dynasty-card glass-panel" data-dynasty="chola">
+            <div class="dynasty-card-bg" style="background-image: linear-gradient(rgba(12, 12, 14, 0.4), rgba(12, 12, 14, 0.9)), url('assets/brihadeeswarar.jpg');"></div>
+            <div class="dynasty-card-content">
+              <div class="dynasty-card-emblem">🐅</div>
+              <h3>The Cholas</h3>
+              <p class="dynasty-tagline">Tiger Emblem • Kaveri Delta</p>
+              <p>Master builders and maritime conquerors who dominated South India and trade routes across the Bay of Bengal, leaving behind the Great Living Chola Temples.</p>
+              <div class="dynasty-card-footer">
+                <span>View Dynasty Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pandya Card -->
+          <div class="dynasty-card glass-panel" data-dynasty="pandya">
+            <div class="dynasty-card-bg" style="background-image: linear-gradient(rgba(12, 12, 14, 0.4), rgba(12, 12, 14, 0.9)), url('assets/thiruvalluvar.jpg');"></div>
+            <div class="dynasty-card-content">
+              <div class="dynasty-card-emblem">🐟</div>
+              <h3>The Pandyas</h3>
+              <p class="dynasty-tagline">Twin Fish Emblem • Madurai</p>
+              <p>Renowned for pearl fisheries, ancient maritime trade with Greece/Rome, and convening the grand Sangam academies of literature in Madurai.</p>
+              <div class="dynasty-card-footer">
+                <span>View Dynasty Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pallava Card -->
+          <div class="dynasty-card glass-panel" data-dynasty="pallava">
+            <div class="dynasty-card-bg" style="background-image: linear-gradient(rgba(12, 12, 14, 0.4), rgba(12, 12, 14, 0.9)), url('assets/shore_temple.jpg');"></div>
+            <div class="dynasty-card-content">
+              <div class="dynasty-card-emblem">🐂</div>
+              <h3>The Pallavas</h3>
+              <p class="dynasty-tagline">Nandi Bull Emblem • Kanchipuram</p>
+              <p>Pioneers of Dravidian rock-cut architecture. Rulers Narasimhavarman I and Mahendravarman I carved monolithic temples out of solid rock cliffs.</p>
+              <div class="dynasty-card-footer">
+                <span>View Dynasty Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chera Card -->
+          <div class="dynasty-card glass-panel" data-dynasty="chera">
+            <div class="dynasty-card-bg" style="background-image: linear-gradient(rgba(12, 12, 14, 0.6), rgba(12, 12, 14, 0.95)), url('assets/thiruvalluvar.jpg');"></div>
+            <div class="dynasty-card-content">
+              <div class="dynasty-card-emblem">🏹</div>
+              <h3>The Cheras</h3>
+              <p class="dynasty-tagline">Bow & Arrow Emblem • Kongu / Malabar</p>
+              <p>Rulers of the western hills and coastlines, controlling spice trade routes with ancient Rome and developing a formidable navy under King Senguttuvan.</p>
+              <div class="dynasty-card-footer">
+                <span>View Dynasty Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nayaka Card -->
+          <div class="dynasty-card glass-panel" data-dynasty="nayaka">
+            <div class="dynasty-card-bg" style="background-image: linear-gradient(rgba(12, 12, 14, 0.5), rgba(12, 12, 14, 0.95)), url('assets/brihadeeswarar.jpg');"></div>
+            <div class="dynasty-card-content">
+              <div class="dynasty-card-emblem">🛡️</div>
+              <h3>The Nayakas</h3>
+              <p class="dynasty-tagline">Boar Emblem • Madurai & Thanjavur</p>
+              <p>Governors who grew into independent rulers, creating massive pillared halls (Mandapams), introducing Carnatic music structures, and painting masterpieces.</p>
+              <div class="dynasty-card-footer">
+                <span>View Dynasty Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Art, Literature & Architecture Section -->
+    <section class="culture-section section-padding" id="culture">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cultural Pillars</h2>
+          <div class="decorative-divider"><span></span></div>
+          <p class="sub-header">The pillars of classical Tamil society—immortal literature, sacred stone temples, and expressive classical arts.</p>
+        </div>
+
+        <div class="culture-tabs">
+          <button class="tab-btn active" data-tab="literature">Literature & Language</button>
+          <button class="tab-btn" data-tab="architecture">Temple Architecture</button>
+          <button class="tab-btn" data-tab="art">Classical Arts</button>
+        </div>
+
+        <!-- Tab Content 1: Literature -->
+        <div class="tab-pane active" id="tab-literature">
+          <div class="tab-content-text">
+            <h3>One of the Oldest Surviving Languages</h3>
+            <p>Tamil is classified as a Classical Language by UNESCO, with literature dating back more than two millennia. The core of this civilization is recorded in early poetic anthologies.</p>
+            <ul>
+              <li><strong>Sangam Corpus:</strong> 2,381 poems by 473 poets, classified into Aham (internal/love) and Puram (external/war).</li>
+              <li><strong>Thirukkural:</strong> Written by Saint Thiruvalluvar, it contains 1,330 couplets on Ethics, Wealth, and Love, translating universal wisdom.</li>
+              <li><strong>Great Epics:</strong> Works like Silappatikaram (The Tale of the Anklet) document ancient town life, laws, and the legendary Kannagi.</li>
+            </ul>
+          </div>
+          <div class="tab-content-media">
+            <img src="assets/thiruvalluvar.jpg" alt="Thiruvalluvar Statue Kanyakumari">
+            <div class="tab-content-overlay">
+              <caption>The 133-Foot Thiruvalluvar Statue representing the 133 chapters of the Kural.</caption>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content 2: Architecture -->
+        <div class="tab-pane" id="tab-architecture">
+          <div class="tab-content-text">
+            <h3>The Stone Marvels of Dravidian Art</h3>
+            <p>Dravidian temple architecture is defined by towering pyramidal gateways (Gopurams), massive assembly halls (Mandapams), and the central tower (Vimana) built directly over the sanctum.</p>
+            <ul>
+              <li><strong>Rock-cut Shrines:</strong> First carved out of living granite boulders by the Pallavas at Mahabalipuram in the 7th century.</li>
+              <li><strong>Brihadeeswarar Temple:</strong> Built by Rajaraja I in 1010 CE. The Vimana reaches 216 feet, capped by an 80-ton single stone cupola.</li>
+              <li><strong>Meenakshi Temple:</strong> Known for its 14 towering Gopurams covered in thousands of colorful mythological stucco figures.</li>
+            </ul>
+          </div>
+          <div class="tab-content-media">
+            <img src="assets/brihadeeswarar.jpg" alt="Brihadeeswarar Vimana Thanjavur">
+            <div class="tab-content-overlay">
+              <caption>Brihadeeswarar Temple of Thanjavur - UNESCO World Heritage Site.</caption>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content 3: Art -->
+        <div class="tab-pane" id="tab-art">
+          <div class="tab-content-text">
+            <h3>A Legacy of Rhythm and Expression</h3>
+            <p>Tamil Nadu's performance culture and craft traditions continue to thrive in classical dance, music systems, and traditional bronze casting.</p>
+            <ul>
+              <li><strong>Bharatanatyam:</strong> Ancient classical dance characterized by geometric poses, complex rhythmic footwork (Nritta), and facial expressions (Abhinaya).</li>
+              <li><strong>Carnatic Music:</strong> One of the two main genres of Indian classical music, characterized by complex Ragas (melodic frameworks) and Talas (rhythms).</li>
+              <li><strong>Chola Bronzes:</strong> The lost-wax process is used to cast bronze icons like Nataraja (Lord of the Cosmic Dance), symbolizing dynamic balance.</li>
+            </ul>
+          </div>
+          <div class="tab-content-media">
+            <img src="assets/shore_temple.jpg" alt="Classical Bharatanatyam Pose">
+            <div class="tab-content-overlay">
+              <caption>A visual tribute to Tamil Nadu's legacy of classical aesthetics.</caption>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive Map Explorer Section -->
+    <section class="heritage-section section-padding" id="heritage">
+      <div class="container">
+        <div class="section-header">
+          <h2>Heritage Explorer</h2>
+          <div class="decorative-divider"><span></span></div>
+          <p class="sub-header">Click on the hot-spots of the regional map to explore historical sites and archaeological findings.</p>
+        </div>
+
+        <div class="heritage-map-container">
+          <!-- Stylized Map Canvas -->
+          <div class="map-canvas-container">
+            <!-- Custom Styled Path Map representing Tamil Nadu -->
+            <svg class="map-svg" viewBox="0 0 400 500">
+              <!-- Highly stylized simplified vector representing the general shape of TN -->
+              <path class="map-outline-path" d="M 230,50 
+                       C 240,40 260,30 280,30 
+                       C 300,30 320,60 330,80 
+                       C 340,90 350,110 360,130 
+                       C 370,150 380,180 390,200 
+                       C 380,210 370,220 350,220 
+                       C 340,230 340,250 350,270 
+                       C 360,290 365,310 370,330 
+                       C 360,350 340,360 320,370 
+                       C 300,380 280,390 260,400 
+                       C 240,410 220,430 200,450 
+                       C 190,460 185,475 180,480 
+                       C 175,480 170,470 170,450 
+                       C 165,430 160,410 155,400 
+                       C 150,390 130,385 110,380 
+                       C 90,375 70,370 60,350 
+                       C 50,330 40,310 30,290 
+                       C 20,270 20,240 30,220 
+                       C 40,200 60,195 80,190 
+                       C 100,185 120,180 135,170 
+                       C 150,160 160,140 170,120 
+                       C 180,100 190,80 200,70 
+                       C 210,60 220,60 230,50 Z" />
+            </svg>
+
+            <!-- Marker 1: Mahabalipuram -->
+            <div class="map-marker" style="top: 25%; left: 82%;" data-site="mahabalipuram">
+              <div class="marker-pin"></div>
+              <div class="marker-ripple"></div>
+              <span class="map-marker-label">Mahabalipuram</span>
+            </div>
+
+            <!-- Marker 2: Thanjavur -->
+            <div class="map-marker" style="top: 55%; left: 68%;" data-site="thanjavur">
+              <div class="marker-pin"></div>
+              <div class="marker-ripple"></div>
+              <span class="map-marker-label">Thanjavur</span>
+            </div>
+
+            <!-- Marker 3: Madurai -->
+            <div class="map-marker" style="top: 68%; left: 52%;" data-site="madurai">
+              <div class="marker-pin"></div>
+              <div class="marker-ripple"></div>
+              <span class="map-marker-label">Madurai</span>
+            </div>
+
+            <!-- Marker 4: Keezhadi -->
+            <div class="map-marker" style="top: 72%; left: 58%;" data-site="keezhadi">
+              <div class="marker-pin"></div>
+              <div class="marker-ripple"></div>
+              <span class="map-marker-label">Keezhadi Dig Site</span>
+            </div>
+
+            <!-- Marker 5: Kanyakumari -->
+            <div class="map-marker" style="top: 94%; left: 45%;" data-site="kanyakumari">
+              <div class="marker-pin"></div>
+              <div class="marker-ripple"></div>
+              <span class="map-marker-label">Kanyakumari</span>
+            </div>
+          </div>
+
+          <!-- Site Detail Cards (Dynamic side pane) -->
+          <div class="map-details-card glass-panel">
+            <div class="map-details-placeholder" id="map-placeholder">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+              <h3>Explore Tamil Heritage</h3>
+              <p>Select any pin on the map to load historical background, photos, and geographical significance of the region.</p>
+            </div>
+
+            <!-- Detail Pane: Mahabalipuram -->
+            <div class="map-details-content" id="detail-mahabalipuram">
+              <span class="map-details-tag">UNESCO World Heritage Site</span>
+              <h3>Mahabalipuram</h3>
+              <div class="map-details-meta">
+                <span>Location: <strong>Chengalpattu District</strong></span>
+                <span>Era: <strong>7th - 8th Century CE</strong></span>
+              </div>
+              <p>Mahabalipuram, or Mamallapuram, was a bustling seaport of the Pallava Dynasty. It boasts massive, stunning rock-cut shrines carved out of single granite boulders, including the Five Rathas (chariots), the descent of the Ganges relief, and the sea-facing Shore Temple built by Narasimhavarman II.</p>
+              <button class="map-details-btn">Learn More</button>
+            </div>
+
+            <!-- Detail Pane: Thanjavur -->
+            <div class="map-details-content" id="detail-thanjavur">
+              <span class="map-details-tag">Imperial Chola Capital</span>
+              <h3>Thanjavur</h3>
+              <div class="map-details-meta">
+                <span>Location: <strong>Thanjavur District</strong></span>
+                <span>Era: <strong>11th Century CE</strong></span>
+              </div>
+              <p>The capital of the Imperial Cholas, Thanjavur is the home of the world-famous Brihadeeswarar Temple (Big Temple). Built entirely of granite in just seven years under Rajaraja Chola I, it is an engineering wonder whose top cupola shadow supposedly never falls on the ground at noon.</p>
+              <button class="map-details-btn">Learn More</button>
+            </div>
+
+            <!-- Detail Pane: Madurai -->
+            <div class="map-details-content" id="detail-madurai">
+              <span class="map-details-tag">Ancient City of Nectar</span>
+              <h3>Madurai</h3>
+              <div class="map-details-meta">
+                <span>Location: <strong>Madurai District</strong></span>
+                <span>Era: <strong>3rd Century BCE Onward</strong></span>
+              </div>
+              <p>One of the oldest continuously inhabited cities in the world, Madurai was the seat of the Pandya kings. It is built around the majestic Meenakshi Sundareswarar Temple. Madurai was the historic hub of the Tamil Sangam literature assemblies and the famous ancient jasmine trade.</p>
+              <button class="map-details-btn">Learn More</button>
+            </div>
+
+            <!-- Detail Pane: Keezhadi -->
+            <div class="map-details-content" id="detail-keezhadi">
+              <span class="map-details-tag">Active Archaeological Site</span>
+              <h3>Keezhadi</h3>
+              <div class="map-details-meta">
+                <span>Location: <strong>Sivaganga District</strong></span>
+                <span>Era: <strong>6th Century BCE (580 BCE)</strong></span>
+              </div>
+              <p>The Keezhadi excavations along the Vaigai river basin have revolutionized historical timelines. Artifacts include advanced brick masonry, water drainage systems, pottery with Tamil-Brahmi script, weaving tools, and foreign beads, indicating a literate, secular, urban civilization from 580 BCE.</p>
+              <button class="map-details-btn">Learn More</button>
+            </div>
+
+            <!-- Detail Pane: Kanyakumari -->
+            <div class="map-details-content" id="detail-kanyakumari">
+              <span class="map-details-tag">Southernmost Tip</span>
+              <h3>Kanyakumari</h3>
+              <div class="map-details-meta">
+                <span>Location: <strong>Kanyakumari District</strong></span>
+                <span>Era: <strong>Ancient Sangam Period</strong></span>
+              </div>
+              <p>The tip of the Indian subcontinent where the Indian Ocean, Arabian Sea, and Bay of Bengal converge. It features the rock island supporting the 133-foot stone statue of Saint Thiruvalluvar, representing the 133 chapters of his masterpiece, the Thirukkural.</p>
+              <button class="map-details-btn">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dynasty Details Modal Window -->
+  <div class="modal-overlay" id="dynasty-modal">
+    <div class="modal-container glass-panel">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-sidebar">
+          <div class="modal-emblem" id="modal-emblem">🐅</div>
+          <div class="modal-quick-info">
+            <div class="info-item">
+              <span>Emblem</span>
+              <p id="info-emblem-name">Tiger (Puli)</p>
+            </div>
+            <div class="info-item">
+              <span>Capital Cities</span>
+              <p id="info-capital">Uraiyur, Thanjavur, Gangaikonda Cholapuram</p>
+            </div>
+            <div class="info-item">
+              <span>Main Ports</span>
+              <p id="info-ports">Poompuhar, Nagapattinam</p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-body">
+          <h2 id="modal-title">The Chola Empire</h2>
+          <p class="dynasty-epoch" id="modal-epoch">9th – 13th Century CE (Imperial Period)</p>
+          <p class="dynasty-desc" id="modal-description">The Cholas were one of the longest-ruling dynasties in world history. Under Rajaraja I and Rajendra I, the dynasty expanded into a mighty military, economic, and cultural empire. They controlled large parts of southern India, Sri Lanka, and sent naval expeditions to Southeast Asia (Sumatra, Malaya), monopolizing trade routes with China.</p>
+          
+          <h4>Prominent Kings</h4>
+          <div class="modal-rulers-list" id="modal-rulers">
+            <div class="ruler-item">
+              <h5>Karikala Chola</h5>
+              <p>Early Sangam king, built the Kallanai (Grand Anicut) dam on Kaveri.</p>
+            </div>
+            <div class="ruler-item">
+              <h5>Rajaraja Chola I</h5>
+              <p>Built Brihadeeswarar Temple, consolidated southern India.</p>
+            </div>
+          </div>
+
+          <h4>Key Contributions</h4>
+          <ul class="modal-achievements" id="modal-achievements">
+            <li>Pioneered the lost-wax casting technique for detailed Chola Bronzes.</li>
+            <li>Created a highly structured local self-government system (Uttiramerur inscriptions).</li>
+            <li>Constructed the "Great Living Chola Temples" - UNESCO sites of architectural genius.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo">
+          <div class="logo-symbol">தமிழ்</div>
+          <span class="gold-gradient-text">Tamil Nadu History</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#dynasties">Dynasties</a></li>
+          <li><a href="#culture">Culture</a></li>
+          <li><a href="#heritage">Heritage Map</a></li>
+        </ul>
+        <div class="decorative-divider"><span></span></div>
+        <p class="copyright">© 2026 Tamil Nadu Historical Archives. Crafted with premium HTML/CSS for historical preservation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
